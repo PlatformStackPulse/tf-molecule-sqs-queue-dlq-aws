@@ -23,7 +23,7 @@ A tf-label molecule that provisions an SQS main queue wired to a dead letter que
 
 ```hcl
 module "sqs_queue_dlq" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-sqs-queue-dlq-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-sqs-queue-dlq-aws.git?ref=v1.1.1"
 
   namespace = "eg"
   stage     = "prod"
@@ -54,9 +54,9 @@ No providers.
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_dlq"></a> [dlq](#module\_dlq) | git::https://github.com/PlatformStackPulse/tf-atom-sqs-queue-aws.git | 0fc607b4161d90e581137af1c5f5528d15e36e26 |
-| <a name="module_queue"></a> [queue](#module\_queue) | git::https://github.com/PlatformStackPulse/tf-atom-sqs-queue-aws.git | 0fc607b4161d90e581137af1c5f5528d15e36e26 |
-| <a name="module_redrive_allow"></a> [redrive\_allow](#module\_redrive\_allow) | git::https://github.com/PlatformStackPulse/tf-atom-sqs-queue-redrive-allow-policy-aws.git | 2c307e9351866f6ac395cc859f522cc1888688b3 |
+| <a name="module_dlq"></a> [dlq](#module\_dlq) | git::https://github.com/PlatformStackPulse/tf-atom-sqs-queue-aws.git | v1.1.0 |
+| <a name="module_queue"></a> [queue](#module\_queue) | git::https://github.com/PlatformStackPulse/tf-atom-sqs-queue-aws.git | v1.1.0 |
+| <a name="module_redrive_allow"></a> [redrive\_allow](#module\_redrive\_allow) | git::https://github.com/PlatformStackPulse/tf-atom-sqs-queue-redrive-allow-policy-aws.git | v1.1.0 |
 | <a name="module_this"></a> [this](#module\_this) | git::https://github.com/PlatformStackPulse/tf-label.git | v1.0.0 |
 
 ### Resources
